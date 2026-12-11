@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/Fitness-Sebastian-Tapia-PFY2202/static/css/main.53900caf.css",
-    "main.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/main.2c95a32a.js",
+    "main.css": "/Fitness-Sebastian-Tapia-PFY2202/static/css/main.dd816cf9.css",
+    "main.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/main.e2b463dc.js",
     "static/js/392.bf534c26.chunk.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/392.bf534c26.chunk.js",
     "static/js/453.6c51f094.chunk.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/453.6c51f094.chunk.js",
     "static/js/586.e0ba07c6.chunk.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/586.e0ba07c6.chunk.js",
     "static/js/396.7acfba74.chunk.js": "/Fitness-Sebastian-Tapia-PFY2202/static/js/396.7acfba74.chunk.js",
     "index.html": "/Fitness-Sebastian-Tapia-PFY2202/index.html",
-    "main.53900caf.css.map": "/Fitness-Sebastian-Tapia-PFY2202/static/css/main.53900caf.css.map",
-    "main.2c95a32a.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/main.2c95a32a.js.map",
+    "main.dd816cf9.css.map": "/Fitness-Sebastian-Tapia-PFY2202/static/css/main.dd816cf9.css.map",
+    "main.e2b463dc.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/main.e2b463dc.js.map",
     "392.bf534c26.chunk.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/392.bf534c26.chunk.js.map",
     "453.6c51f094.chunk.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/453.6c51f094.chunk.js.map",
     "586.e0ba07c6.chunk.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/586.e0ba07c6.chunk.js.map",
     "396.7acfba74.chunk.js.map": "/Fitness-Sebastian-Tapia-PFY2202/static/js/396.7acfba74.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.53900caf.css",
-    "static/js/main.2c95a32a.js"
+    "static/css/main.dd816cf9.css",
+    "static/js/main.e2b463dc.js"
   ]
 }
