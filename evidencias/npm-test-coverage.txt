@@ -1,0 +1,52 @@
+
+> ejercitate@0.1.0 test:coverage
+> react-scripts test --coverage --watchAll=false
+
+PASS src/api/validacion.test.js (5.394 s)
+PASS src/apollo/cliente.test.js (5.506 s)
+PASS src/formato.test.js (5.498 s)
+PASS src/api/base.test.js (5.582 s)
+PASS src/api/entrenamientos.test.js (5.614 s)
+PASS src/seguimiento.test.js (5.588 s)
+PASS src/mocks/handlers.test.js (5.641 s)
+PASS src/components/FalloMock.test.js (6.346 s)
+PASS src/components/Estados.test.js (6.509 s)
+PASS src/App.integracion.test.js (10.455 s)
+--------------------|---------|----------|---------|---------|-------------------
+File                | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+--------------------|---------|----------|---------|---------|-------------------
+All files           |     100 |    98.81 |     100 |     100 |                   
+ src                |     100 |      100 |     100 |     100 |                   
+  App.js            |     100 |      100 |     100 |     100 |                   
+  formato.js        |     100 |      100 |     100 |     100 |                   
+  seguimiento.js    |     100 |      100 |     100 |     100 |                   
+ src/api            |     100 |      100 |     100 |     100 |                   
+  base.js           |     100 |      100 |     100 |     100 |                   
+  entrenamientos.js |     100 |      100 |     100 |     100 |                   
+  validacion.js     |     100 |      100 |     100 |     100 |                   
+ src/apollo         |     100 |    85.71 |     100 |     100 |                   
+  cliente.js        |     100 |    85.71 |     100 |     100 | 14-16             
+ src/components     |     100 |    98.61 |     100 |     100 |                   
+  Catalogo.js       |     100 |      100 |     100 |     100 |                   
+  Detalle.js        |     100 |    97.72 |     100 |     100 | 109               
+  Estados.js        |     100 |      100 |     100 |     100 |                   
+  FalloMock.js      |     100 |      100 |     100 |     100 |                   
+  Historial.js      |     100 |      100 |     100 |     100 |                   
+  Iconos.js         |     100 |      100 |     100 |     100 |                   
+  Plan.js           |     100 |      100 |     100 |     100 |                   
+ src/graphql        |     100 |      100 |     100 |     100 |                   
+  detalle.js        |     100 |      100 |     100 |     100 |                   
+ src/hooks          |     100 |      100 |     100 |     100 |                   
+  useCatalogo.js    |     100 |      100 |     100 |     100 |                   
+  useSeguimiento.js |     100 |      100 |     100 |     100 |                   
+ src/mocks          |     100 |      100 |     100 |     100 |                   
+  datos.js          |     100 |      100 |     100 |     100 |                   
+  handlers.js       |     100 |      100 |     100 |     100 |                   
+  server.js         |     100 |      100 |     100 |     100 |                   
+--------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 10 passed, 10 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        14.682 s
+Ran all test suites.
