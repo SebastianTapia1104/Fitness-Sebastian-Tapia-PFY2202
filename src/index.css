@@ -368,13 +368,17 @@ a.tarjeta:hover, a.tarjeta:focus-visible { background: #232326; }
 }
 
 .ejercicio {
+  background: var(--superficie);
+  border-radius: 14px;
+}
+
+.ejercicio .check {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 8px;
   align-items: center;
-  background: var(--superficie);
-  border-radius: 14px;
   padding: 12px 14px;
+  cursor: pointer;
 }
 
 .ejercicio.hecho { box-shadow: inset 0 0 0 1px rgba(48, 209, 88, 0.55); }

@@ -153,21 +153,22 @@ export function Detalle({
               const activo = marcados.includes(ejercicio.id);
               return (
                 <li key={ejercicio.id} className={activo ? 'ejercicio hecho' : 'ejercicio'}>
-                  <div>
-                    <h3>{ejercicio.nombre}</h3>
-                    <p className="musculo">{ejercicio.musculo}</p>
-                    <p className="series">
-                      {textoSeries(ejercicio.series)}
-                      {' · '}
-                      {textoRepeticiones(ejercicio.repeticiones)}
-                      {' · '}
-                      {textoDescanso(ejercicio.descanso)}
-                    </p>
-                  </div>
                   <label className="check">
+                    <span>
+                      <h3>{ejercicio.nombre}</h3>
+                      <p className="musculo">{ejercicio.musculo}</p>
+                      <p className="series">
+                        {textoSeries(ejercicio.series)}
+                        {' · '}
+                        {textoRepeticiones(ejercicio.repeticiones)}
+                        {' · '}
+                        {textoDescanso(ejercicio.descanso)}
+                      </p>
+                    </span>
                     <input
                       type="checkbox"
                       checked={activo}
+                      aria-label={`Marcar ${ejercicio.nombre}`}
                       onChange={() => alternarMarca(ejercicio.id)}
                     />
                     <span className="sr">Marcar {ejercicio.nombre}</span>
