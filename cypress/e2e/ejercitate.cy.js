@@ -2,7 +2,7 @@
 // Cypress recorre la aplicación como lo haría una persona.
 // El service worker de MSW responde el listado REST y el detalle GraphQL.
 
-const inicio = '/fitness-Sebastian-Tapia-PFY2202/';
+const inicio = '/Fitness-Sebastian-Tapia-PFY2202/';
 
 describe('Ejercítate - pruebas E2E', () => {
   beforeEach(() => {

@@ -2,7 +2,7 @@
   "name": "ejercitate",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://SebastianTapia1104.github.io/fitness-Sebastian-Tapia-PFY2202",
+  "homepage": "https://SebastianTapia1104.github.io/Fitness-Sebastian-Tapia-PFY2202",
   "dependencies": {
     "@apollo/client": "^4.3.10",
     "@testing-library/dom": "^10.4.2",

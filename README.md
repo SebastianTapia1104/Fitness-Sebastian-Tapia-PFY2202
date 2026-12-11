@@ -89,10 +89,12 @@ npm install
 npm start
 ```
 
-Con el `homepage` del proyecto, la aplicación queda en http://localhost:3000/fitness-Sebastian-Tapia-PFY2202/
+Con el `homepage` del proyecto, la aplicación queda en http://localhost:3000/Fitness-Sebastian-Tapia-PFY2202/
 
 ## GitHub Pages
 
-El repositorio todavía no está creado. Cuando se publique, el nombre previsto es `fitness-Sebastian-Tapia-PFY2202`, que es el que pide la actividad (`fitness-nombre-apellido-siglaCurso`) y el que ya está en `homepage`.
+El repositorio es [Fitness-Sebastian-Tapia-PFY2202](https://github.com/SebastianTapia1104/Fitness-Sebastian-Tapia-PFY2202). El nombre sigue el patrón de la actividad (`fitness-nombre-apellido-siglaCurso`) y es el que está en `homepage`.
+
+El sitio publicado queda en https://SebastianTapia1104.github.io/Fitness-Sebastian-Tapia-PFY2202/
 
 `npm run deploy` genera la compilación, copia `index.html` como `404.html` para que las rutas sigan funcionando al recargar, y la publica en la rama `gh-pages`.
